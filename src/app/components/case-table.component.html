@@ -1,0 +1,30 @@
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Politician</th>
+      <th scope="col">Case / allegation</th>
+      <th scope="col">Initiating party</th>
+      <th scope="col">Date filed / referred</th>
+      <th scope="col" class="numeric">Days elapsed</th>
+      <th scope="col">Status</th>
+      <th scope="col">Date detained</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (row of rows(); track row.entry.id) {
+      @let entry = row.entry;
+      <tr>
+        <td class="person">{{ entry.name }}<span class="person-meta">{{ row.affiliation }}</span></td>
+        <td class="allegation">{{ entry.allegation }}</td>
+        <td class="agency"><app-initiating-party [entry]="entry" /></td>
+        <td class="date-col">
+          {{ row.filed }}
+          @if (entry.detail) { <div class="date-detail">{{ entry.detail }}</div> }
+        </td>
+        <td class="numeric days" [class.day-stopped]="entry.detained">{{ row.days }}</td>
+        <td class="status-col"><span appStatusBadge [status]="entry.status"></span></td>
+        <td class="detention" [class.dim]="!entry.detained">{{ row.detained }}</td>
+      </tr>
+    }
+  </tbody>
+</table>

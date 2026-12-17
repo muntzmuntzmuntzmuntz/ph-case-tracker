@@ -1,0 +1,24 @@
+@let entry = row().entry;
+<div class="record-top">
+  <div class="person">{{ entry.name }}<span class="person-meta">{{ row().affiliation }}</span></div>
+  <span appStatusBadge [status]="entry.status"></span>
+</div>
+<div class="mobile-case">{{ entry.allegation }}</div>
+<div class="mobile-agency">Initiating party: <app-initiating-party [entry]="entry" /></div>
+<div class="mobile-grid">
+  <div>
+    <div class="mobile-label">Date filed / referred</div>
+    <div class="mobile-value">
+      {{ row().filed }}
+      @if (entry.detail) { <div class="date-detail">{{ entry.detail }}</div> }
+    </div>
+  </div>
+  <div>
+    <div class="mobile-label">Days elapsed</div>
+    <div class="days" [class.day-stopped]="entry.detained">{{ row().days }}</div>
+  </div>
+  <div>
+    <div class="mobile-label">Date detained</div>
+    <div class="mobile-value">{{ row().detained }}</div>
+  </div>
+</div>

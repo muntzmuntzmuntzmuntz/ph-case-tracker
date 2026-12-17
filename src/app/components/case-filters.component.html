@@ -1,0 +1,36 @@
+<label class="search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input #search type="search" placeholder="Search name, case or agency" aria-label="Search name, case or agency" [value]="query()" (input)="query.set(search.value)"></label>
+@if (showChamber()) {
+<div class="select-wrap">
+  <label for="chamber">Chamber</label>
+  <select #chamberSelect id="chamber" [value]="chamber()" (change)="updateChamber(chamberSelect.value)">
+    <option value="all">All chambers</option>
+    <option value="senate">Senators</option>
+    <option value="house">House of Representatives</option>
+  </select>
+</div>
+}
+<div class="select-wrap">
+  <label for="status">Status</label>
+  <select #statusSelect id="status" [value]="filterStatus()" (change)="updateStatus(statusSelect.value)">
+    <option value="all">All statuses</option>
+    <option value="custody-group">Detained / in custody</option>
+    <option value="wanted-group">Wanted / warrant</option>
+    <option value="bail">Out on bail</option>
+    <option value="open-group">Complaints / investigations</option>
+    <option value="charged">Formal charges filed</option>
+    <option value="dismissed">Dismissed</option>
+    <option value="acquitted">Acquitted</option>
+    <option value="convicted">Convicted</option>
+  </select>
+</div>
+<div class="select-wrap">
+  <label for="sort">Sort by</label>
+  <select #sortSelect id="sort" [value]="sort()" (change)="updateSort(sortSelect.value)">
+    <option value="default">Tracker order</option>
+    <option value="elapsed-desc">Days elapsed ↓</option>
+    <option value="elapsed-asc">Days elapsed ↑</option>
+    <option value="newest">Newest date</option>
+    <option value="oldest">Oldest date</option>
+    <option value="name">Name A–Z</option>
+  </select>
+</div>

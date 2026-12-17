@@ -1,0 +1,10 @@
+<div class="chamber-row">
+  <div class="chamber-name">{{group().name}}</div>
+  <div class="chamber-num">{{group().total}}</div></div>
+<p>{{group().records}} tracked case / referral records</p>
+<div class="bar" aria-hidden="true">
+  <div class="detained-segment" [style.width.%]="group().percent"></div>
+  <div class="other-segment" [style.width.%]="100-group().percent"></div></div>
+<div class="bar-legend">
+  <span><i class="dot red"></i>{{group().detained}} in custody</span>
+  <span><i class="dot"></i>{{group().other}} no current custody recorded</span></div>
