@@ -71,7 +71,7 @@ export class AppComponent {
   });
   readonly rows = computed(() => this.filtered().map(displayCase));
   readonly hasFilters=computed(()=>this.chamber()!==(this.view()==='home'?'all':this.view())||this.filterStatus()!=='all'||this.query().length>0||this.sort()!=='default');
-  readonly title=computed(()=>this.view()==='home'?'Philippine Case Tracker':this.view()==='senate'?'Senators Case Tracker':'House of Representatives Case Tracker');
+  readonly title=computed(()=>this.view()==='home'?'Bantay Kaso':this.view()==='senate'?'Senators Case Tracker':'House of Representatives Case Tracker');
   readonly subtitle=computed(()=>this.view()==='home'?'Complaints, referrals and custody records since 2025.':this.view()==='senate'?'Sitting senators with tracked complaints, referrals and cases.':'Current and former House members in the flood-control case tracker.');
   readonly breadcrumb=computed(()=>this.view()==='home'?'Overview':this.view()==='senate'?'Senators':'House of Representatives');
 

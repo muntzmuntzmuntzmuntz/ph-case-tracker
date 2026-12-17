@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <title>Bantay Kaso</title>
+  <rect width="100" height="100" rx="12" fill="white"/>
+  <defs>
+    <path id="star" d="M0-10 3-3.4 10-2.7 4.7 2 6.2 9 0 5.3-6.2 9-4.7 2-10-2.7-3-3.4Z"/>
+  </defs>
+  <g fill="none" stroke="#ffb900" stroke-width="2.6" stroke-linejoin="round">
+    <use href="#star" x="28" y="26"/>
+    <use href="#star" x="72" y="26"/>
+    <use href="#star" x="50" y="44"/>
+  </g>
+  <g fill="white" stroke="#0038a8" stroke-width="3">
+    <rect x="10" y="13" width="7" height="74"/>
+    <rect x="34" y="13" width="6" height="74"/>
+    <rect x="60" y="13" width="6" height="74"/>
+    <rect x="83" y="13" width="7" height="74"/>
+    <rect x="6" y="6" width="88" height="7" rx="2"/>
+    <rect x="6" y="87" width="88" height="7" rx="2"/>
+  </g>
+  <g fill="white" stroke="#ce1126" stroke-linejoin="round">
+    <rect x="5" y="56" width="90" height="16" rx="2.5" stroke-width="3"/>
+    <path d="M48 64a3.2 3.2 0 1 1 4 0l1.3 5h-6.6Z" stroke-width="1.9"/>
+  </g>
+</svg>

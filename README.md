@@ -1,4 +1,4 @@
-# PH Case Tracker
+# Bantay Kaso
 
 Angular 20 standalone application. Browser-only dashboard with a static dataset.
 
